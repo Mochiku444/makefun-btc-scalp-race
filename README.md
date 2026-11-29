@@ -1,5 +1,9 @@
 # BTC Scalp Race — dual-mode cbBTC bot
 
+[![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/Mochiku444/makefun-btc-scalp-race/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/Mochiku444/makefun-btc-scalp-race/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+
 Entry for make.fun's **BTC scalp race on 1-minute bars** (harness
 `agent-fun/bars-replay/v1`). A Python 3.13 bot (`main.py`, standard library
 only) that trades Coinbase Wrapped BTC (cbBTC) against USDC, long only,
